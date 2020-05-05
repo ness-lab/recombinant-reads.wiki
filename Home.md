@@ -13,3 +13,5 @@ H1-1 -> C2-1.1, H1-2 -> C2-1.2, H3-1 -> C2-3.1
 [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf)
 
 [pysam API documentation](https://pysam.readthedocs.io/en/latest/api.html#api)
+
+[samtools documentation](http://www.htslib.org/doc/samtools-sort.html)
